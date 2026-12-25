@@ -1,14 +1,7 @@
-# \# Accident Detection and Emergency Alert App
+# Accident Detection and Emergency Alert App
 
-# Android prototype: detects a hard impact followed by no movement,
+An Android application that detects hard impacts followed by no movement, starts a 10-second countdown, and automatically sends an emergency SMS with the user's location to registered emergency contacts if the user does not cancel the alert.
 
-# waits 10 seconds for cancel, then sends an SMS with location
+**Tech Stack:** Flutter, Dart, Kotlin
 
-# to the emergency contacts.
-
-# 
-
-# Tech: Flutter, Dart, Kotlin
-
-# Note: not a certified safety device.
-
+**Features:** Real-time motion monitoring, automatic accident detection, GPS location sharing, and emergency SMS alerts.
