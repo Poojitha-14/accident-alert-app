@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accident Alert App</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#243b55,#0b1118);color:#eef2f6;font:16px/1.6 system-ui,sans-serif;text-align:center;padding:16px;box-sizing:border-box}
+.icon{font-size:80px;animation:shake .25s 8;position:relative}
+.ring{position:absolute;top:20px;width:110px;height:110px;border:3px solid #ff5a4f;border-radius:50%;animation:ring 1.4s ease-out infinite}
+.wrap{position:relative;display:flex;justify-content:center;width:200px;height:150px;align-items:center}
+@keyframes ring{from{transform:scale(.6);opacity:1}to{transform:scale(2);opacity:0}}
+p{width:260px;margin:6px;padding:10px;border:1px solid #33506e;border-radius:10px;background:#16263a}
+h1{line-height:1.2;animation:up .8s both}
+p{opacity:0;animation:up .5s forwards}
+.bar{width:220px;height:6px;background:#33424f;margin:16px}
+.bar i{display:block;height:100%;background:#ffcc00;animation:load 5s linear forwards}
+a{color:#ffcc00}
+@keyframes shake{25%{transform:rotate(-15deg)}75%{transform:rotate(15deg)}}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes load{from{width:0}to{width:100%}}
+</style></head><body>
+<div class="wrap" aria-hidden="true"><span class="ring" style="top:20px"></span><span class="ring" style="animation-delay:.7s"></span><div class="icon">📱</div></div>
+<h1>Accident Detection and<br>Emergency Alert App</h1>
+<p style="animation-delay:.8s">💥 Impact detected</p>
+<p style="animation-delay:1.8s">⏱️ 10 seconds to cancel</p>
+<p style="animation-delay:2.8s">📩 SMS with location</p>
+<div class="bar"><i></i></div>
+<a href="https://github.com/Poojitha-14/accident-alert-app">Skip to GitHub project →</a>
+<script>setTimeout(()=>location.href='https://github.com/Poojitha-14/accident-alert-app',5200)</script>
+</body></html>
